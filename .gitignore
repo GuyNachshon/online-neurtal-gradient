@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Large data / model files
+data
+docs/parameter-golf/data/
+checkpoints/
+*.pt
+*.ptz
+logs/
+
+# Claude Code local state
+.claude/

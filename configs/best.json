@@ -1,0 +1,29 @@
+{
+  "phase1_complete": true,
+  "phase2_complete": true,
+  "phase3_complete": true,
+  "pgs_validated": true,
+  "pgs_helps": false,
+  "pgs_ablation": {
+    "baseline_bpb": 1.6879,
+    "surprise_bpb": 2.8494,
+    "loss_bpb": 2.7876,
+    "random_bpb": 1.9328,
+    "conclusion": "PGS does not help in short 5min training. All modes worse than baseline. Surprise/loss scoring selects harder tokens that slow learning. Random masking best of PGS modes but still worse than full training."
+  },
+  "base_val_bpb": 1.871033,
+  "artifact_bytes": 15815249,
+  "model_config": {
+    "n_layers": 10, "dim": 512, "n_heads": 8, "n_kv_heads": 4,
+    "ff_mult": 3, "seq_len": 2048, "vocab_size": 1024
+  },
+  "online_ngd": {
+    "best_lr": 0.002,
+    "best_update_every": 1,
+    "fisher_normalized": true,
+    "static_bpb": 1.871033,
+    "full_val_bpb": 1.709835,
+    "full_val_delta": -0.161198
+  },
+  "full_val_bpb": 1.709835
+}

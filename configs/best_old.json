@@ -1,0 +1,18 @@
+{
+  "phase": 5,
+  "base_model_path": "checkpoints/phase1_model.pt",
+  "fisher_path": "checkpoints/phase1_fisher.pt",
+  "static_bpb_1xH100_5min": 1.871033,
+  "artifact_bytes": 15815249,
+  "impl_validated": true,
+  "static_bpb_lr0_check": 1.871033,
+  "best_lr": 0.002,
+  "best_lr_bpb_10pct": 1.813659,
+  "best_lr_delta": -0.057374,
+  "fisher_normalized": true,
+  "best_update_every": 1,
+  "best_ue_bpb_10pct": 1.813662,
+  "full_val_bpb": 1.709835,
+  "full_val_delta": -0.161198,
+  "full_val_wall_seconds": 1311.6
+}
